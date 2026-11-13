@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>👑 BIGBANG & G-Dragon: The Course</title>
+<meta name="description" content="A fan course on BIGBANG and G-Dragon, published while the XX: COSMOS 20th-anniversary world tour plays Kai Tak Stadium in Hong Kong on 13-15 and 17 November 2026. The story, the members, the songs, the V.I.P fandom and the concert guide - with original illustrations and quizzes.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0c0716">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👑</text></svg>">
+<script>
+  /* set theme before first paint to avoid a flash */
+  (function () {
+    try {
+      var t = localStorage.getItem("bigbang-gd.theme");
+      document.documentElement.dataset.theme = (t === "light" || t === "dark") ? t : "dark";
+    } catch (e) { document.documentElement.dataset.theme = "dark"; }
+  })();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="confetti" aria-hidden="true"></div>
+
+<header class="topbar">
+  <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">☰</button>
+  <span class="brand-badge" aria-hidden="true">👑</span>
+  <div class="brand">
+    <span class="brand-title">BIGBANG & GD</span>
+    <span class="brand-sub">XX: COSMOS · Hong Kong 2026 🇭🇰</span>
+  </div>
+  <div class="topbar-tools">
+    <span class="progress-pill" id="progressPill" aria-live="polite" title="Pages finished">0 / 7 done</span>
+    <button class="icon-btn theme-btn" id="themeBtn" type="button" aria-label="Switch to dark theme" title="Switch theme">🌙</button>
+  </div>
+  <div class="progressbar" id="progressBar" role="progressbar" aria-label="Course progress" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0"><span></span></div>
+</header>
+
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Course pages">
+    <div class="search-wrap">
+      <span class="search-ico" aria-hidden="true">🔎</span>
+      <label class="sr-only" for="search">Find a song, member or word</label>
+      <input id="search" type="search" placeholder="Find a song, member, word…" autocomplete="off" spellcheck="false">
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+    </div>
+    <div class="nav-list" id="navList"></div>
+    <p class="nav-foot">XX = 20 years 👑</p>
+  </nav>
+
+  <div class="scrim" id="scrim" hidden></div>
+
+  <main id="content" class="content" tabindex="-1">
+    <div class="content-inner">
+      <article class="card">
+        <div class="section-head">
+          <div class="sec-emoji" id="sectionEmoji" aria-hidden="true">🌸</div>
+          <div class="sec-meta">
+            <p class="eyebrow" id="sectionGroup"></p>
+            <h1 id="sectionTitle"></h1>
+            <p class="sec-blurb" id="sectionBlurb"></p>
+          </div>
+        </div>
+        <div id="toggleWrap">
+          <label class="done-toggle">
+            <input type="checkbox" id="doneToggle">
+            <span class="done-text" id="doneText">⭐ I learned this page!</span>
+          </label>
+        </div>
+        <div class="prose" id="sectionBody"></div>
+        <div id="quizHost" hidden></div>
+        <nav class="pager" aria-label="Page navigation">
+          <button class="pager-btn" id="prevBtn" type="button">← Back</button>
+          <button class="pager-btn" id="nextBtn" type="button">Next page →</button>
+        </nav>
+      </article>
+    </div>
+  </main>
+</div>
+
+<footer class="site-foot">
+  <p>👑 <strong>BIGBANG & G-Dragon: The Course</strong> · built while XX: COSMOS plays Hong Kong<br>
+  All illustrations are original artwork made for this course. 🌌</p>
+</footer>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

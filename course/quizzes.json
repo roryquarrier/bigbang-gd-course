@@ -1,0 +1,363 @@
+{
+ "_note": "Quiz bank for the BIGBANG & G-Dragon course. 'answer' is a 0-based index into options.",
+ "story": {
+  "title": "The Story — 2006 to Tonight",
+  "questions": [
+   {
+    "q": "When did BIGBANG debut?",
+    "options": [
+     "2006",
+     "2011",
+     "2015",
+     "2020"
+    ],
+    "answer": 0,
+    "why": "19 August 2006 — which is exactly why 2026 is the 20th-anniversary tour."
+   },
+   {
+    "q": "Which song, written by G-Dragon at 19, was their breakthrough?",
+    "options": [
+     "Bang Bang Bang",
+     "Lies",
+     "Still Life",
+     "Blue"
+    ],
+    "answer": 1,
+    "why": "'Lies' (2007) topped the charts for weeks and set the 'idols who write their own hits' formula."
+   },
+   {
+    "q": "Where did G-Dragon announce the 2026 world tour?",
+    "options": [
+     "At a Seoul fan meeting",
+     "On Instagram Live",
+     "Headlining Coachella",
+     "At the MAMA awards"
+    ],
+    "answer": 2,
+    "why": "April 2026, on stage at Coachella with Taeyang and Daesung: 'It's going to be crazy. Do not miss out.'"
+   },
+   {
+    "q": "What does 'XX' in the tour name stand for?",
+    "options": [
+     "Extra extra",
+     "20 (twenty years)",
+     "A hug",
+     "Two encores"
+    ],
+    "answer": 1,
+    "why": "XX = 20 in Roman numerals — the 20th anniversary. COSMOS is everything after."
+   },
+   {
+    "q": "How many members perform on the XX: COSMOS tour?",
+    "options": [
+     "Five",
+     "Four",
+     "Three",
+     "Two"
+    ],
+    "answer": 2,
+    "why": "G-Dragon, Taeyang and Daesung — a trio, with 20 years of songs kept whole."
+   }
+  ]
+ },
+ "members": {
+  "title": "The Members",
+  "questions": [
+   {
+    "q": "Who is BIGBANG's leader and main songwriter?",
+    "options": [
+     "Taeyang",
+     "Daesung",
+     "G-Dragon",
+     "T.O.P"
+    ],
+    "answer": 2,
+    "why": "G-Dragon — he wrote 'Lies', 'Haru Haru', 'Fantastic Baby' and much more."
+   },
+   {
+    "q": "Which member is the group's main vocalist and dancer?",
+    "options": [
+     "Taeyang",
+     "G-Dragon",
+     "Seungri",
+     "Daesung"
+    ],
+    "answer": 0,
+    "why": "Taeyang — solo hits include 'Ringa Linga' and 'Eyes, Nose, Lips'."
+   },
+   {
+    "q": "Which member built a huge solo career in Japan?",
+    "options": [
+     "Daesung",
+     "Taeyang",
+     "G-Dragon",
+     "T.O.P"
+    ],
+    "answer": 0,
+    "why": "Daesung (D-LITE) — theatres sold out in Japan, plus legendary variety-show energy."
+   },
+   {
+    "q": "Which former member is NOT on this tour?",
+    "options": [
+     "T.O.P",
+     "Taeyang",
+     "Daesung",
+     "G-Dragon"
+    ],
+    "answer": 0,
+    "why": "T.O.P left YG in 2022 after 'Still Life'. Fans still chant for him, but he's not touring."
+   },
+   {
+    "q": "'Maknae' means...",
+    "options": [
+     "the leader",
+     "the youngest member",
+     "the main dancer",
+     "the producer"
+    ],
+    "answer": 1,
+    "why": "The youngest member — in BIGBANG that was Seungri."
+   }
+  ]
+ },
+ "gd": {
+  "title": "G-Dragon",
+  "questions": [
+   {
+    "q": "What is G-Dragon's fashion brand called?",
+    "options": [
+     "Crown Club",
+     "PEACEMINUSONE",
+     "Übermensch",
+     "BangBong"
+    ],
+    "answer": 1,
+    "why": "PEACEMINUSONE — the daisy motif fans recognise instantly."
+   },
+   {
+    "q": "What was G-Dragon's 2025 solo album called?",
+    "options": [
+     "Coup d'Etat",
+     "Heartbreaker",
+     "Übermensch",
+     "Kwon Ji Yong"
+    ],
+    "answer": 2,
+    "why": "Übermensch — with a sold-out world tour to match."
+   },
+   {
+    "q": "'Power' was significant because...",
+    "options": [
+     "it was his first single in 7 years",
+     "it was a BIGBANG song",
+     "it won a Grammy",
+     "it was only released in Japan"
+    ],
+    "answer": 0,
+    "why": "2024's 'Power' was his first single in seven years — then 'Home Sweet Home' teased the reunion."
+   },
+   {
+    "q": "Why is GD considered a fashion icon?",
+    "options": [
+     "He wore what he was told",
+     "He broke the rule that idols wear what they're given — now every idol has fashion deals",
+     "He only wears one brand",
+     "He designs all YG's clothes"
+    ],
+    "answer": 1,
+    "why": "Chanel front rows, PEACEMINUSONE, the Para-Noise Air Force 1 collabs — he changed idol fashion."
+   },
+   {
+    "q": "What does 'Übermensch' reference?",
+    "options": [
+     "A German car",
+     "Nietzsche's idea of becoming a higher self",
+     "A Japanese manga",
+     "A Korean folk tale"
+    ],
+    "answer": 1,
+    "why": "Keep becoming the next version of yourself — 20 years in, still 'the beginning'."
+   }
+  ]
+ },
+ "songs": {
+  "title": "The Songs",
+  "questions": [
+   {
+    "q": "Which 2012 song was BIGBANG's global anthem?",
+    "options": [
+     "Lies",
+     "Fantastic Baby",
+     "Sober",
+     "Blue"
+    ],
+    "answer": 1,
+    "why": "'WOW Fantastic Baby' — played at parties worldwide, hundreds of millions of views."
+   },
+   {
+    "q": "Which 2022 song marked the four-member return?",
+    "options": [
+     "Still Life",
+     "Bae Bae",
+     "Tonight",
+     "Hands Up"
+    ],
+    "answer": 0,
+    "why": "'Still Life (봄여름가을겨울)' — reflective, grown-up, like a farewell letter that became a reunion."
+   },
+   {
+    "q": "Which album gave us Bang Bang Bang, Loser, Bae Bae and Sober?",
+    "options": [
+     "Alive",
+     "MADE",
+     "Tonight",
+     "Übermensch"
+    ],
+    "answer": 1,
+    "why": "MADE (2015) — one of the biggest K-pop album runs ever."
+   },
+   {
+    "q": "'Good Boy' is a track by...",
+    "options": [
+     "Daesung solo",
+     "G-Dragon × Taeyang",
+     "T.O.P solo",
+     "all of BIGBANG"
+    ],
+    "answer": 1,
+    "why": "GD X TAEYANG — the duo sub-unit, back in the 2026 setlist."
+   },
+   {
+    "q": "Which order tells the story best?",
+    "options": [
+     "Bang Bang Bang → Lies → Still Life",
+     "Lies → Fantastic Baby → Still Life",
+     "Still Life → Lies → Blue",
+     "Blue → Lies → Bang Bang Bang"
+    ],
+    "answer": 1,
+    "why": "Explosion → reign → reflection: 2007, 2012, 2022."
+   }
+  ]
+ },
+ "fandom": {
+  "title": "The Fandom",
+  "questions": [
+   {
+    "q": "What is BIGBANG's official fandom name?",
+    "options": [
+     "ARMY",
+     "VIP",
+     "EXO-L",
+     "Crown"
+    ],
+    "answer": 1,
+    "why": "V.I.P — one of the oldest fandom names in K-pop."
+   },
+   {
+    "q": "What shape is the official BIGBANG light stick?",
+    "options": [
+     "A star",
+     "A heart",
+     "A crown",
+     "A bomb"
+    ],
+    "answer": 2,
+    "why": "The BangBong is crown-shaped — the whole stadium becomes a golden crown ocean."
+   },
+   {
+    "q": "What does 'bias' mean?",
+    "options": [
+     "Your favourite member",
+     "A chart scandal",
+     "A slow song",
+     "A light stick version"
+    ],
+    "answer": 0,
+    "why": "Your favourite member. Everyone has one."
+   },
+   {
+    "q": "What are V.I.P famous for?",
+    "options": [
+     "Being the newest fandom",
+     "Being multi-generational — 2007 fans now bring their kids",
+     "Only streaming",
+     "Never going to concerts"
+    ],
+    "answer": 1,
+    "why": "Multi-generational loyalty: 30-somethings and teens at the same show."
+   },
+   {
+    "q": "The unwritten VIP law during ballads is...",
+    "options": [
+     "Sit down",
+     "Crown sticks up",
+     "Total silence",
+     "Phone flashlights only"
+    ],
+    "answer": 1,
+    "why": "Crown sticks UP. It's the moment people fly across the world for."
+   }
+  ]
+ },
+ "concert": {
+  "title": "Hong Kong 2026",
+  "questions": [
+   {
+    "q": "Where is BIGBANG playing in Hong Kong?",
+    "options": [
+     "Hong Kong Coliseum",
+     "AsiaWorld Arena",
+     "Kai Tak Stadium",
+     "Central Harbourfront"
+    ],
+    "answer": 2,
+    "why": "Kai Tak Stadium (Main Stadium), Kai Tak Sports Park — capacity ~50,000."
+   },
+   {
+    "q": "Why is the Hong Kong stop historic?",
+    "options": [
+     "First ever HK show",
+     "First joint HK stage since January 2017",
+     "Free entry",
+     "It's a fan meeting, not a concert"
+    ],
+    "answer": 1,
+    "why": "Their first joint Hong Kong stage in almost ten years."
+   },
+   {
+    "q": "Which MTR line serves Kai Tak Stadium?",
+    "options": [
+     "Island Line",
+     "Tuen Ma Line (Kai Tak / Sung Wong Toi, Exit D)",
+     "Tsuen Wan Line",
+     "East Rail Line"
+    ],
+    "answer": 1,
+    "why": "Tuen Ma Line — Kai Tak Station or Sung Wong Toi, Exit D, 5-10 min walk."
+   },
+   {
+    "q": "A fourth Hong Kong show was added because...",
+    "options": [
+     "The venue got bigger",
+     "The first three nights sold out",
+     "A member returned",
+     "The tour was extended a year"
+    ],
+    "answer": 1,
+    "why": "The 13-15 Nov shows sold out in September, so 17 November was added."
+   },
+   {
+    "q": "Smart move after the show?",
+    "options": [
+     "Rush Kai Tak Station with everyone",
+     "Walk to Sung Wong Toi station once the crush clears",
+     "Wait for a taxi",
+     "Drive home"
+    ],
+    "answer": 1,
+    "why": "The whole crowd funnels to Kai Tak Station first — Sung Wong Toi clears sooner."
+   }
+  ]
+ }
+}
